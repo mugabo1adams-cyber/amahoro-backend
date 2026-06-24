@@ -1,0 +1,24 @@
+{
+  "name": "amahoro-backend",
+  "version": "1.0.0",
+  "description": "Amahoro Challenge — WhatsApp AI coaching backend",
+  "main": "amahoro-server.js",
+  "scripts": {
+    "start": "node amahoro-server.js",
+    "dev": "nodemon amahoro-server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "@supabase/supabase-js": "^2.43.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "node-cron": "^3.0.3",
+    "twilio": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
